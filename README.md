@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 data-importer="text" align="center">Hey there!</h1>
 
-<!--
-**nullmashina/nullmashina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###
 
-Here are some ideas to get you started:
+<p data-importer="text" align="left">My name is nullmashina, a self-taught cybersecurity enthusiast. I'm based in Bosnia and Herzegovina.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###
+
+<h2 data-importer="text" align="center">About me</h2>
+
+###
+
+<p data-importer="text" align="left"> I'm nullmashina, based in Bosnia and Herzegovina. I'm working towards a career in cybersecurity; as it is my passion. On this profile, you will find tooling I make, and other silly little projects.
